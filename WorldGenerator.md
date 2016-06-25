@@ -1,6 +1,6 @@
 #WorldGenerator
 
-Without WorldGenerators, Monocraft wouldn't have any WorldTile loaded! So every WorldTile generates its terrain, by a world generator. There are different types of WorldGenerators (you'll find their documentation here).
+Without WorldGenerators, Monocraft wouldn't have any WorldTile loaded! So every WorldTile generates its terrain, by a world generator. There are different types of WorldGenerators (you'll find their documentation [here](https://github.com/TheRealVira/Monocraft/wiki/WorldGeneratorTyp)).
 
 > NOTE: All generators are defined equally, but just for showing purposes, I'll write down one WorldGenerator as a flat, and one as a noisy one!
 
