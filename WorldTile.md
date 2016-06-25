@@ -7,3 +7,8 @@ A WorldTile is a class which manly holds an 'WORLD_TILE_WIDTH'x'WORLD_TILE_WIDTH
 * [2] = back  (South)
 * [3] = left  (West)
 
+The constants are defined:
+
+`
+        public const int WORLD_TILE_WIDTH = 16;
+        public const int WORLD_TILE_HEIGHT = 256;`
